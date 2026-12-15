@@ -17,8 +17,8 @@ function calculate(num1, operator, num2) {
     }
 }
 
-console.log(calculate(10,'+',5));  
-console.log(calculate(10,'-',5));  
-console.log(calculate(10,'*',5));  
-console.log(calculate(10,'/',2));  
-console.log(calculate(10,'/',0));  
+console.log(calculate(1,'+',5));  
+console.log(calculate(1,'-',5));  
+console.log(calculate(1,'*',5));  
+console.log(calculate(1,'/',2));  
+console.log(calculate(1,'/',0));  
